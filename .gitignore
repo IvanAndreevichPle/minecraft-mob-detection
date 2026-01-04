@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+venv/
+.env/
+
+# Большие файлы (скачивать отдельно)
+*.pth
+*.pt
+datasets/minecraft/train/
+datasets/minecraft/valid/
+datasets/minecraft/test/
+datasets/minecraft/video.mp4
+artifacts/videos/
+artifacts/fcos/epoch_*.pth
+artifacts/yolo/weights/
+

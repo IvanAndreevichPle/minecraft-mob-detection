@@ -1,0 +1,32 @@
+# YOLOv8 dataset configuration for Minecraft Mob Detection
+# Ultralytics YOLO format
+
+# Paths
+path: /home/ubuntu/mmdetection/datasets/minecraft
+train: train
+val: valid
+test: test
+
+# Number of classes
+nc: 17
+
+# Class names
+names:
+  0: bee
+  1: chicken
+  2: cow
+  3: creeper
+  4: enderman
+  5: fox
+  6: frog
+  7: ghast
+  8: goat
+  9: llama
+  10: pig
+  11: sheep
+  12: skeleton
+  13: spider
+  14: turtle
+  15: wolf
+  16: zombie
+
